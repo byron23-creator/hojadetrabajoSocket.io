@@ -1,0 +1,14 @@
+{
+  "name": "hojadetrabajo",
+  "version": "1.0.0",
+  "description": "Un chat en tiempo real con Node.js y Socket.IO",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}
+
