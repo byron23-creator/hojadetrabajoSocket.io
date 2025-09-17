@@ -1,5 +1,6 @@
 # Chat en Tiempo Real con Node.js y Socket.IO
 
+<img width="1904" height="998" alt="Captura de pantalla 2025-09-16 a la(s) 10 49 48 p  m" src="https://github.com/user-attachments/assets/b7e6712b-d120-4ac3-8b22-f49ba9f711b9" />
 
 Hoja de trabajo de conceptos básicos de la comunicación en tiempo real utilizando WebSockets a través de la librería Socket.IO.
 
